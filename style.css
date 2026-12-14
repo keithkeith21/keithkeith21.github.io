@@ -275,3 +275,16 @@ ul { margin: 0; padding: 0; list-style: none; }
   box-shadow: var(--shadow);
   margin-bottom: 1.5rem;
 }
+/* ===== Project screenshots + key findings ===== */
+.card-shot { display: block; background: var(--navy-800); }
+.card-shot img {
+  width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: top left;
+  transition: opacity 0.2s;
+}
+.card-shot:hover img { opacity: 0.9; }
+.card-insight {
+  border-left: 4px solid var(--amber); background: var(--bg-alt);
+  padding: 0.7rem 0.9rem; border-radius: 0 10px 10px 0; color: var(--text) !important;
+}
+.card-insight strong { color: var(--navy-900); }
+.card-insight code { font-size: 0.88em; background: #fff; padding: 0.05em 0.35em; border-radius: 4px; }
