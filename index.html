@@ -45,7 +45,7 @@
       <ul id="nav-menu" class="nav-menu">
         <li><a href="#home" class="nav-link">Home</a></li>
         <li><a href="#about" class="nav-link">About</a></li>
-        <li><a href="#projects" class="nav-link">Projects &amp; Certificates</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
         <li><a href="#contact" class="nav-link">Contact</a></li>
       </ul>
     </nav>
@@ -60,13 +60,13 @@
           <p class="eyebrow">Aspiring Data Analyst &bull; Future Data Engineer</p>
           <h1>Hi, I'm <span class="accent">Jasfher</span>.<br>I turn raw data into clear answers.</h1>
           <p class="lead">
-            I'm a third-year Computer Science student who builds data analytics projects
-            with SQL, Python, and Power BI. I care about understanding why each step works,
-            not just memorizing syntax.
+            I'm a Computer Science student and freelance-ready data analyst. I clean data
+            with Python and SQL, model it, and turn it into Power BI dashboards that show
+            what to do next.
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#projects">View my projects</a>
-            <a class="btn btn-ghost" href="#contact">Contact me</a>
+            <a class="btn btn-ghost" href="#contact">Hire me</a>
           </div>
         </div>
  
@@ -134,8 +134,8 @@
             </p>
             <p>
               My goal is to become a Data Engineer. I'm starting as a Data Analyst to build a strong
-              foundation, and I'm looking for an on-the-job training (OJT) opportunity in a
-              data-related role.
+              foundation, and I'm now open to freelance work and OJT in
+              data-related roles.
             </p>
           </div>
  
@@ -175,122 +175,56 @@
       </div>
     </section>
  
-    <!-- ===== PROJECTS & CERTIFICATES ===== -->
+    <!-- ===== PROJECTS ===== -->
     <section id="projects" class="section section-alt">
       <div class="container">
         <header class="section-head reveal">
-          <p class="eyebrow">Projects &amp; Certificates</p>
+          <p class="eyebrow">Projects</p>
           <h2>What I've built so far</h2>
-          <p class="section-sub">Each project follows the same path: clean the data, model it, analyze it, and present the results.</p>
+          <p class="section-sub">Each project follows the same path: clean the data, model it, analyze it, and turn it into answers a business can act on.</p>
         </header>
  
         <div class="cards">
- 
-          <!-- Project 1 -->
+
           <article class="card reveal">
-            <svg class="card-thumb" viewBox="0 0 320 150" role="img" aria-label="Bar chart thumbnail representing the financial consumer project">
-              <rect width="320" height="150" fill="#12304f"/>
-              <rect x="40" y="80" width="30" height="50" rx="6" fill="#1e4a75"/>
-              <rect x="90" y="56" width="30" height="74" rx="6" fill="#2dd4bf"/>
-              <rect x="140" y="70" width="30" height="60" rx="6" fill="#1e4a75"/>
-              <rect x="190" y="36" width="30" height="94" rx="6" fill="#2dd4bf"/>
-              <rect x="240" y="50" width="30" height="80" rx="6" fill="#fbbf24"/>
-            </svg>
+            <a class="card-shot" href="healthcare-dashboard.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Power BI dashboard showing appointment no-shows by age group, SMS notification, month and neighbourhood">
+              <img src="healthcare-dashboard.png" alt="Power BI dashboard showing appointment no-shows by age group, SMS notification, month and neighbourhood" width="958" height="538" loading="lazy">
+            </a>
             <div class="card-body">
-              <p class="card-meta">Completed &bull; Data analytics</p>
-              <h3>Financial Consumer Analysis</h3>
-              <p>
-                An analysis of consumer financial data that looks at spending patterns and
-                customer behavior. I organized the raw dataset into clean tables and wrote SQL
-                queries to answer business questions, then presented the results in a dashboard.
-              </p>
-              <ul class="tags tags-small">
-                <li>MySQL</li><li>Power BI</li><li>Data modeling</li>
-              </ul>
-              
-              <a class="card-link" href="https://github.com/keithkeith21/Financial_Consumer_Analysis" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
-            </div>
-          </article>
- 
-          <!-- Project 2 -->
-          <article class="card reveal">
-            <svg class="card-thumb" viewBox="0 0 320 150" role="img" aria-label="Line chart thumbnail representing the e-commerce project">
-              <rect width="320" height="150" fill="#12304f"/>
-              <polyline points="30,110 80,90 130,100 180,60 230,70 290,30" fill="none" stroke="#2dd4bf" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-              <circle cx="80" cy="90" r="6" fill="#fbbf24"/>
-              <circle cx="180" cy="60" r="6" fill="#fbbf24"/>
-              <circle cx="290" cy="30" r="6" fill="#fbbf24"/>
-            </svg>
-            <div class="card-body">
-              <p class="card-meta">Completed &bull; Data analytics</p>
-              <h3>E-Commerce Sales Analysis</h3>
-              <p>
-                A study of online store data covering orders, products, and customers. I designed a
-                star schema so sales could be analyzed by product, customer, and time, then built
-                dashboard visuals to show which areas drive the most revenue.
-              </p>
-              <ul class="tags tags-small">
-                <li>MySQL</li><li>Star schema</li><li>Power BI</li>
-              </ul>
-              
-              <a class="card-link" href="https://github.com/keithkeith21/e-commerce_analytics" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
-            </div>
-          </article>
- 
-          <!-- Project 3 -->
-          <article class="card reveal">
-            <svg class="card-thumb" viewBox="0 0 320 150" role="img" aria-label="Database and chart thumbnail representing the healthcare data project">
-              <rect width="320" height="150" fill="#12304f"/>
-              <ellipse cx="110" cy="45" rx="45" ry="14" fill="#2dd4bf"/>
-              <path d="M65 45v50c0 8 20 14 45 14s45-6 45-14V45" fill="none" stroke="#2dd4bf" stroke-width="4"/>
-              <path d="M65 70c0 8 20 14 45 14s45-6 45-14" fill="none" stroke="#2dd4bf" stroke-width="4"/>
-              <rect x="200" y="80" width="24" height="40" rx="5" fill="#fbbf24"/>
-              <rect x="234" y="56" width="24" height="64" rx="5" fill="#2dd4bf"/>
-              <rect x="268" y="70" width="24" height="50" rx="5" fill="#1e4a75"/>
-            </svg>
-            <div class="card-body">
-              <p class="card-meta">Completed &bull; Python + SQL + BI</p>
-              <h3>Healthcare Patient Records</h3>
-              <p>
-                My most complete pipeline so far. I clean a patient records dataset with Python and
-                pandas, build a star schema and all transformations in MySQL, and then connect the
-                result to Power BI for the final dashboard.
-              </p>
-              <ul class="tags tags-small">
-                <li>Python</li><li>pandas</li><li>MySQL</li><li>Power BI</li>
-              </ul>
-              <!-- TODO: replace with your real repository link -->
+              <p class="card-meta">Python + SQL + Power BI</p>
+              <h3>Healthcare Appointment No-Shows</h3>
+              <p>A full pipeline: I clean the patient appointment data with Python and pandas, build the star schema and transformations in MySQL, then connect it to Power BI to find out who misses appointments and when.</p>
+              <p class="card-insight"><strong>Key finding:</strong> About 1 in 5 of the 110.5K appointments (20.19%) were no-shows. Missed visits peak in May, and Jardim Camburi has the most no-shows of any neighbourhood. Reminders can be targeted there first.</p>
+              <ul class="tags tags-small"><li>Python</li><li>pandas</li><li>MySQL</li><li>Power BI</li></ul>
               <a class="card-link" href="https://github.com/keithkeith21/Medical-Appointment" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
             </div>
           </article>
-        </div>
- 
-        <!-- Certificates -->
-        <header class="section-head section-head-sub reveal">
-          <h3 class="subheading">Certificates</h3>
-        </header>
- 
-        <div class="cards cards-certs">
-          <!--
-            TEMPLATE: copy this block for each real certificate you earn.
- 
-            <article class="card cert reveal">
-              <div class="card-body">
-                <p class="card-meta">Issuer name &bull; Month Year</p>
-                <h3>Certificate title</h3>
-                <p>One sentence on what you learned.</p>
-                <a class="card-link" href="LINK-TO-CERTIFICATE" target="_blank" rel="noopener noreferrer">View certificate &rarr;</a>
-              </div>
-            </article>
-          -->
-          <article class="card cert reveal">
+
+          <article class="card reveal">
+            <a class="card-shot" href="financial-dashboard.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Power BI dashboard of consumer financial complaints by submission method, sub-product, month and company">
+              <img src="financial-dashboard.png" alt="Power BI dashboard of consumer financial complaints by submission method, sub-product, month and company" width="1070" height="597" loading="lazy">
+            </a>
             <div class="card-body">
-              <p class="card-meta">In progress</p>
-              <h3>More certificates coming soon</h3>
-              <p>
-                I'm continuing my studies in Python, SQL, and Power BI, and I'll add certificates
-                here as I earn them.
-              </p>
+              <p class="card-meta">MySQL + Power BI</p>
+              <h3>Financial Consumer Complaints</h3>
+              <p>An analysis of consumer financial complaints. I organized the raw dataset into clean tables, wrote SQL queries to answer business questions, and presented the results in a Power BI dashboard.</p>
+              <p class="card-insight"><strong>Key finding:</strong> 98.30% of complaints got a timely response. Most complaints (62.74%) come in through the web, mortgage products lead the sub-product breakdown, and complaint volume spikes in September.</p>
+              <ul class="tags tags-small"><li>MySQL</li><li>Power BI</li><li>Data modeling</li></ul>
+              <a class="card-link" href="https://github.com/keithkeith21/Financial_Consumer_Analysis" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <a class="card-shot" href="ecommerce-schema.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size image: Star schema diagram with a sales fact table linked to customer, order, product, seller and payment dimension tables">
+              <img src="ecommerce-schema.png" alt="Star schema diagram with a sales fact table linked to customer, order, product, seller and payment dimension tables" width="951" height="622" loading="lazy">
+            </a>
+            <div class="card-body">
+              <p class="card-meta">MySQL + Star schema</p>
+              <h3>E-Commerce Sales Analysis</h3>
+              <p>A study of online store data covering orders, products, sellers and customers. I designed a star schema so sales can be analyzed by product, customer, seller and time, then built dashboard visuals on top of it.</p>
+              <p class="card-insight"><strong>Key finding:</strong> One <code>fact_sales</code> table linked to customer, order, product and seller dimensions, so any revenue question (by product, customer or period) becomes a single clean query.</p>
+              <ul class="tags tags-small"><li>MySQL</li><li>Star schema</li><li>Power BI</li></ul>
+              <a class="card-link" href="https://github.com/keithkeith21/e-commerce_analytics" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
             </div>
           </article>
         </div>
@@ -302,15 +236,14 @@
       <div class="container">
         <header class="section-head reveal">
           <p class="eyebrow">Contact</p>
-          <h2>Let's work together</h2>
-          <p class="section-sub">I'm open to OJT and internship opportunities in data analytics. Send me a message and I'll reply as soon as I can.</p>
+          <h2>Need your data turned into answers?</h2>
+          <p class="section-sub">I'm open to freelance data analytics work, such as data cleaning, SQL reporting and Power BI dashboards, as well as OJT. Send me a message and I'll reply as soon as I can.</p>
         </header>
  
         <div class="contact-grid">
           <ul class="contact-list reveal">
             <li>
               <span class="contact-label">Email</span>
-              <!-- TODO: replace with your real email -->
               <a href="mailto:jasfherpantoja21@gmail.com">jasfherpantoja21@gmail.com</a>
             </li>
             <li>
